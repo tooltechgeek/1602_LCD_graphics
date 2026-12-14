@@ -1,6 +1,6 @@
 # 6x16 and 4x16 Logical Pixel Display on a 2x16 I2C Character LCD
 
-Turn a standard **2x16 character LCD** (PCF8574 I2C backpack) into a **6x16 or 4x16 logical pixel display** with even vertical spacing between logical rows. Instead of printing text, the script maps 4 rows of `0`/`1` pixels onto custom 5x8 glyphs.
+Turn a standard **2x16 character LCD** (PCF8574 I2C backpack) into a **6x16 or 4x16 logical pixel display** with even vertical spacing between logical rows. Instead of printing text, the script maps 4 or 6 rows of `0`/`1` pixels onto custom 5x8 glyphs.
 
 [![Big pixels on 1602](https://img.youtube.com/vi/Pb7GnehR7pc/hqdefault.jpg)](http://www.youtube.com/watch?v=Pb7GnehR7pc)
 
