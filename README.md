@@ -2,6 +2,10 @@
 
 Turn a standard **2x16 character LCD** (PCF8574 I2C backpack) into a **6x16 or 4x16 logical pixel display** with even vertical spacing between logical rows. Instead of printing text, the script maps 4 rows of `0`/`1` pixels onto custom 5x8 glyphs.
 
+[![Big pixels on 1602](https://img.youtube.com/vi/Pb7GnehR7pc/hqdefault.jpg)](http://www.youtube.com/watch?v=Pb7GnehR7pc)
+
+Watch the demo video: [Big pixels on 1602](http://www.youtube.com/watch?v=Pb7GnehR7pc)
+
 ## How It Works (Example for the 4 x 16 logical grid)
 
 * **4x16 logical grid over 2x16 characters**
